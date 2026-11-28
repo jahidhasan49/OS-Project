@@ -1,0 +1,8 @@
+101|Rahim|CSE
+102|Karim|BBA
+148|Jahid|CSE
+139|Nusrat|CSE
+106|Sami|CSE
+116|Taimur|CSE
+146|Fahim|CSE
+136|Rahim|CSE

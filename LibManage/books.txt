@@ -1,0 +1,8 @@
+101|Introduction to Java|Herbert Schildt|Programming|5
+102|Database System Concepts|Silberschatz|Database|3
+103|Operating System Concepts|Abraham Silberschatz|OS|4
+104|Clean Code|Robert C Martin|Programming|2
+105|Computer Networks|Andrew Tanenbaum|Networking|3
+106|Artificial Intelligence|Stuart Russell|AI|2
+107|Operating Systems Project|Rahim|Operating|3
+108|Database Systems|Karim|Database|8
